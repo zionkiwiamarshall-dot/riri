@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Riri and me</title>
+<meta name="claude:search" content="An illustrated, animated love story told as one long walk. Scroll or press play and two hand-drawn characters travel from a froyo shop through dates, the park, home evenings, walks, phone calls and long distance, along a road made of frozen yogurt.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffa9c0">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+
+<!-- One section per scene, in order. Change any words you like. -->
+<main id="words">
+  <section><h1>Riri, it started with froyo.</h1><p>Come walk it with me again.</p></section>
+  <section><h2>Then came the dates.</h2><p>I remember you better than I remember the food.</p></section>
+  <section><h2>The park.</h2><p>Whole afternoons of doing nothing. Best use of an afternoon I know.</p></section>
+  <section><h2>Your place.</h2><p>We put something on to watch. I mostly watched you.</p></section>
+  <section><h2>My place.</h2><p>It was just a room until you were in it, laughing.</p></section>
+  <section><h2>Our walks.</h2><p>We were never really going anywhere. I kept picking the long way.</p></section>
+  <section><h2>Our calls.</h2><p>“Okay, you hang up.” “No, you.” Neither of us did.</p></section>
+  <section><h2>Then the distance.</h2><p>Two places, one moon. The line held.</p></section>
+  <section><h2>Every road goes back to you.</h2><p>Froyo soon? I’ll bring two spoons.</p></section>
+</main>
+
+<nav>
+  <button id="do" class="off">More swirl, please</button>
+  <button id="play">Play our story</button>
+  <button id="music" aria-pressed="false">Music off</button>
+</nav>
+<div id="road"></div>
+
+<script src="people.js"></script>
+<script src="scenes.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

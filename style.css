@@ -1,0 +1,27 @@
+@font-face{font-family:Bagel;src:url(fonts/bagel-fat-one-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#ffa9c0;color:var(--ink,#5a0f2c);font:400 20px/1.35 Gabarito,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+#world{position:fixed;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#words{position:fixed;inset:0;pointer-events:none}
+section{position:absolute;left:24px;right:24px;top:calc(env(safe-area-inset-top) + 40px);opacity:0}
+h1,h2{font:400 clamp(42px,12.4vw,60px)/.98 Bagel,system-ui,sans-serif;text-wrap:balance}
+section p{margin-top:12px;max-width:29ch;text-wrap:pretty}
+nav{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom) + 20px);display:flex;flex-wrap:wrap;justify-content:center;gap:10px;pointer-events:none;z-index:2}
+button{font:700 18px/1 Gabarito,system-ui,sans-serif;border:0;border-radius:99px;padding:0 24px;min-height:52px;cursor:pointer;background:#fff;color:#3b0a20}
+#music{background:rgb(0 0 0/.34);color:#fff;padding:0 18px}
+button:active{transform:scale(.97)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+nav button{pointer-events:auto}
+#do{flex:0 0 auto;margin:0 calc(50% - 120px);width:240px;background:#ffd36b;color:#3b0a20;transition:opacity .3s,transform .15s}
+#do.off{opacity:0;visibility:hidden}
+#road{pointer-events:none}
+@media(min-aspect-ratio:11/10){
+  section{left:6vw;right:auto;width:34vw;top:16vh}
+  h1,h2{font-size:clamp(40px,5.4vw,92px)}
+  section p{font-size:clamp(18px,1.7vw,28px);margin-top:18px}
+  nav{left:6vw;right:auto;width:34vw;justify-content:flex-start;bottom:5vh}
+  #do{margin:0 100px 0 0}
+}
+@media(max-height:480px){section{top:20px}nav{bottom:10px}h1,h2{font-size:34px}section p{font-size:16px}}
